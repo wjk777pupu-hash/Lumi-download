@@ -4,7 +4,7 @@ Windows 桌面美化工具：桌面小工具、螢幕上方的動態列、Dock�
 
 ## 下載
 
-### [⬇ 下載 Lumi 0.10（Windows）](https://github.com/wjk777pupu-hash/Lumi-download/releases/latest/download/Lumi-0.10-windows.zip)
+### [⬇ 下載 Lumi 0.11（Windows）](https://github.com/wjk777pupu-hash/Lumi-download/releases/latest/download/Lumi-0.11-windows.zip)
 
 約 162 MB，需要 64 位元的 Windows 10 或 11。不用註冊 GitHub 帳號。
 
@@ -24,7 +24,7 @@ Windows 桌面美化工具：桌面小工具、螢幕上方的動態列、Dock�
 - 預設會在開機時自動啟動，可以在「設定」的「一般」關掉。
 - 按 `Ctrl` + `Alt` + `L` 可以隨時收起或叫出 Lumi。
 - 啟動時和之後每 6 小時，會到這個下載頁看有沒有新版，不會傳出你的設定或檔案。可以在「設定」的「一般」關掉。
-- 歌詞和天氣預設不連網。開啟歌詞後，歌名和歌手會傳到 lrclib.net；輸入城市後，城市名稱會傳到 open-meteo.com。
+- 歌詞和天氣預設不連網。開啟歌詞後，歌名和歌手會傳到 lrclib.net；輸入城市後，那個地點的位置會傳到 open-meteo.com 查天氣，國外的城市名稱也會傳過去查。
 
 更完整的說明在資料夾裡的 `使用說明.txt`。
 
