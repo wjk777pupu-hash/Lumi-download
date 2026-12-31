@@ -4,7 +4,7 @@ Windows 桌面美化工具：桌面小工具、螢幕上方的動態列、Dock�
 
 ## 下載
 
-### [⬇ 下載 Lumi 0.9（Windows）](https://github.com/wjk777pupu-hash/Lumi-download/releases/latest/download/Lumi-0.9-windows.zip)
+### [⬇ 下載 Lumi 0.9.1（Windows）](https://github.com/wjk777pupu-hash/Lumi-download/releases/latest/download/Lumi-0.9.1-windows.zip)
 
 約 162 MB，需要 64 位元的 Windows 10 或 11。不用註冊 GitHub 帳號。
 
