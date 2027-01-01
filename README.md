@@ -4,7 +4,7 @@ Windows 桌面美化工具：桌面小工具、螢幕上方的動態列、Dock�
 
 ## 下載
 
-### [⬇ 下載 Lumi 0.16（Windows）](https://github.com/wjk777pupu-hash/Lumi-download/releases/download/v0.16/Lumi-0.16-windows.zip)
+### [⬇ 下載 Lumi 0.17.1（Windows）](https://github.com/wjk777pupu-hash/Lumi-download/releases/download/v0.17.1/Lumi-0.17.1-windows.zip)
 
 約 162 MB，需要 64 位元的 Windows 10 或 11。不用註冊 GitHub 帳號。
 
@@ -29,6 +29,8 @@ Windows 桌面美化工具：桌面小工具、螢幕上方的動態列、Dock�
 - 音樂律動聽的是電腦正在播放的聲音，不會錄音。可以在「設定」的「Dock」關掉。
 - 截圖工具（`Ctrl` + `Alt` + `S`）是在這台電腦上讀文字。按「翻譯」會把讀到的文字傳到 Google 翻譯，按「用圖搜尋」會打開 Bing 圖片。
 - 點擊特效只看滑鼠左鍵有沒有按下，不會記錄。可以在「設定」的「特效」關掉。
+- 換了滑鼠游標樣式時，整台電腦的游標會一起換，結束 Lumi 時會還原。
+- 打開「匯率」小工具後，會到 open.er-api.com 查匯率。
 - 歌詞和天氣預設不連網。開啟歌詞後，歌名和歌手會傳到 lrclib.net；輸入城市後，那個地點的位置會傳到 open-meteo.com 查天氣，國外的城市名稱也會傳過去查。
 
 更完整的說明在資料夾裡的 `使用說明.txt`。
